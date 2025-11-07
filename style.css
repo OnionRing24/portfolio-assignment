@@ -1,0 +1,334 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+
+html{
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size:20px;
+    text-rendering:optimizeLegibility;
+}
+
+nav{
+    background-color:aliceblue;
+    max-width:1140;
+    height:auto;
+    padding:0 auto;
+}
+.header-content{
+    display:flex;
+    width:100%;
+    margin:0 auto;
+    padding:5px 10px 5px 10px;
+    align-items:center;
+    justify-content:space-between;
+}
+.logo-container{
+    font-size:200%;
+}
+.header-link{
+    display:flex;
+    width:50%;
+    flex-direction:left;
+}
+ul.header-link{
+    list-style: none;
+    display:flex;
+    font-size:100%;
+    font-weight:400;
+}
+li.header-nav{
+    margin-left: 40px;
+}
+a.nav-link{
+    text-decoration:none;
+    color:black;
+    transition:background 0.2s, color 0.2s;
+}
+a.nav-link:hover, a.nav-link:active{
+    color:#7629be;
+    transition: background 0.2s, color 0.2s;
+}
+
+header{
+    background-color:#7629be;
+    display:flex;
+    max-width:1140;
+    height:100vh;
+    margin:0 auto;
+    align-content:center;
+    align-items:center;
+    justify-content:center;
+}
+.home-hero{
+    width:75%;
+    text-align:center;
+}
+.hero-content h1{
+    font-size:450%;
+    color:aliceblue;
+}
+.hero-info p{
+    font-size:125%;
+    color:aliceblue;
+    font-weight:400;
+}
+.hero-info{
+    margin-bottom:2%;
+}
+.btn{
+    display:inline-block;
+    padding:10px 30px;
+    font-size:125%;
+    font-weight:300;
+    text-decoration:none;
+    border-radius:5px;
+    color:aliceblue;
+    transition:color 0.2s, background 0.2s, border 0.2s;
+}
+.btn:hover, .btn:active{
+    transition:color 0.2s, background 0.2s, border 0.2s;
+}
+.btn-bg{
+    background-color:none;
+    border:2px solid aliceblue;
+    color:aliceblue;
+    font-weight:400;
+}
+.btn-bg:hover, .btn-bg:active{
+    background-color:midnightblue;
+    border:2px solid midnightblue;
+}
+.btn-main{
+    background-color:#7629be;
+}
+.btn-main:hover, .btn-main:active{
+    background-color:midnightblue;
+}
+
+section{
+    display:flex;
+    height:auto;
+    flex-direction:column;
+    max-width:1140;
+    padding:2% 10%;
+    height:auto;
+    align-items:center;
+    align-content:center;
+}
+.about{
+    background-color:aliceblue;
+}
+.row{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    margin-bottom:5%;
+}
+.row h2{
+    font-size:250%;
+}
+.about-content{
+    width:100%;
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    gap:5%;
+}
+.tile-left, .tile-right{
+    width:50%;
+}
+.tile-left h3{
+    font-size:150%;
+}
+.tile-right h3{
+    font-size:150%;
+}
+.tile-left p{
+    font-size:90%;
+    margin:2% 0 4% 0;
+}
+.skills{
+    display:flex;
+    flex-direction:row;
+    gap:5%;
+    margin-top:5%;
+}
+.skillbox{
+    background-color:#b3b3b3;
+    color:black;
+    padding:1%;
+    border-radius:5px;
+    font-size:115%;
+    transition:background 0.2s, color 0.2s;
+}
+.skillboxhtml:hover, .skillboxhtml:active{
+    background-color:#e34f26;
+    transition:background 0.2s, color 0.2s;
+}
+.skillboxcss:hover, .skillboxcss:active{
+    background-color:#663399;
+    color:white;
+    transition:background 0.2s, color 0.2s;
+}
+.skillboxjs:hover, .skillboxjs:active{
+    background-color:#f0db4f;
+    transition:background 0.2s, color 0.2s;
+}
+.skillboxpy:hover, .skillboxpy:active{
+    background-color:#4564b6;
+    color:white;
+}
+.project-cap .btn{
+    margin-top:5%;
+}
+
+.project-container{
+    width:100%;
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    gap:5%;
+    margin-bottom:2%;
+}
+.tiles{
+    width:30%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    gap:5%;
+}
+.tile1 .project-cap{
+    margin-top:10%;
+}
+figure img{
+    width:100%;
+}
+
+.contact .row{
+    margin-bottom:2%;
+}
+.contact{
+    background-color:#7629be;
+}
+.contact h2{
+    color:white;
+}
+.form-container{
+    width:75%;
+    margin:5% 75%;
+    margin-top:0;
+    padding:5%;
+    background-color:white;
+    border-radius:5px;
+    align-items:center;
+    align-content:center;
+    justify-content:center;
+}
+label{
+    font-size:75%;
+    font-weight:700;
+    color:#454545;
+}
+.field{
+    margin-bottom:2%;
+}
+*:focus{outline:none;}
+input[type=text],
+input[type=email],
+textarea{
+    width:100%;
+    padding:1%;
+    border:1px solid #ebebeb;
+    font-size:90%;
+    letter-spacing:0px;
+    background:#f0f0f0;
+    border-radius:5px;
+    font-weight:0;
+    font-family:"Quicksand", sans-serif;
+}
+textarea{
+    height:200px;
+}
+button{
+    border:none;
+    cursor:pointer;
+    transition:background 0.2s, color 0.2s;
+}
+
+.main-footer{
+    background-color:black;
+    display:flex;
+    color:aliceblue;
+}
+.footer-container{
+    display:flex;
+    flex-direction:column;
+    margin:2% 15% 2% 15%;
+    width:100%;
+    justify-content:center;
+    align-content:center;
+    align-items:center;
+}
+.footer-container h4{
+    font-size:150%;
+    margin-bottom:3%;
+}
+.container-top{
+    display:flex;
+    width:100%;
+    flex-direction:row;
+    justify-content:space-between;
+    align-items:center;
+    align-content:center;
+    gap:20%;
+    margin-bottom:2%;
+}
+.footer-right{
+    width:13%;
+}
+ul.social-links{
+    list-style: none;
+    display:flex;
+    font-size:150%;
+    gap:5%;
+}
+.social-links li a:link, .social-links a:visited{
+    text-decoration:none;
+    border:0;
+    color:aliceblue;
+    transition:color 0.2s;
+}
+.github, .linkedin, .twitter, .youtube, .instagram{
+    transition:color 0.2s;
+}
+.github:hover{
+    color:#08872b;
+}
+.linkedin:hover{
+    color:#0077B5;
+}
+.twitter:hover{
+  color:#1da1f2;
+}
+.youtube:hover{
+  color:#f12020;
+}
+.instagram:hover{
+  color:#bc2a8d;
+}
+.container-bottom{
+    font-size:75%;
+    border-top: 1px solid gray;
+    width:100%;
+    padding-top:2%;
+    text-align: center;
+}
+.container-bottom a:link, .container-bottom a:visited, .container-bottom a:active{
+    color:aliceblue;
+    font-weight:bold;
+}

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+        
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <nav>
+            <div class="header-content">
+                <div class="logo-container">
+                    <span>My Portfolio</span>
+                </div>
+                <div class="header-main">
+                    <ul class="header-link">
+                        <li class="header-nav"><a href="#home" class="nav-link">Home</a></li>
+                        <li class="header-nav"><a href="#about" class="nav-link">About</a></li>
+                        <li class="header-nav"><a href="#projects" class="nav-link">Projects</a></li>
+                        <li class="header-nav"><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <header id="hero">
+            <div class="home-hero">
+                <div class="hero-content">
+                    <h1>Welcome to my Web Page</h1>
+                </div>
+                <div class="hero-info">
+                    <p>This is a placeholder webpage for when I want to create a real-world portfolio for myself</p>
+                </div>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-bg">Projects</a>
+                </div>
+            </div>
+        </header>
+
+        <section class="about" id="about">
+            <div class="row">
+                <h2>About Me</h2>
+            </div>
+            <div class="about-content">
+                <div class="tile-left">
+                    <h3>Get to know me!</h3>
+                    <p>As a <b>current college student,</b> I have a strong interest and passion for software development and the process of making them engaging for the general public. Prior to taking the 2-year curriculum, I have made gradual progression within my education on the field; from Code.org, to CodeWizardsHQ, to CMU's online Computer Science course. I am an aspiring <b>front-end developer</b> in search for a field in software development that fits me best, and I'm open to trying new languages and tools, as shown through my <b>large variety</b> of small projects that I worked on.</p>
+                    <a href="#contact" class="btn btn-main">Contact</a>
+                </div>
+                <div class="tile-right">    
+                    <h3>My Skills</h3>
+                    <div class="skills">
+                        <div class="skillbox skillboxhtml">HTML</div>
+                        <div class="skillbox skillboxcss">CSS</div>
+                        <div class="skillbox skillboxjs">Javascript</div>
+                        <div class="skillbox skillboxpy">Python</div>
+                    </div>
+                    <div class="skills">
+                        <div class="skillbox">Web Structuring and Designing</div>
+                        <div class="skillbox">Console-Based Application Scripting</div>
+                        <div class="skillbox">CMU Graphics Programs</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects" id="projects">
+            <div class="row">
+                <h2>Projects</h2>
+            </div>
+
+            <div class="project-container">
+
+                <div class="tiles tile1">
+                    <figure class="projectimg">
+                        <img src="misc/super-racer-screenshot.png">
+                    </figure>
+                    <div class="project-cap">
+                        <h3>Racin' Prototype</h3>
+                        <p>A Racing minigame that was created and refined using the CMU Graphics library</p>
+                        <a href="https://academy.cs.cmu.edu/sharing/aquamarineKitten783130" class="btn btn-main">Visit Project</a>
+                    </div>
+                </div>
+
+                <div class="tiles tile2">
+                    <figure class="projectimg">
+                        <img src="misc/shopping-list.png">
+                    </figure>
+                    <div class="project-cap">
+                        <h3>Shopping List</h3>
+                        <p>A shopping list builder running entirely on the terminal, complete with the ability to add, change, and remove items from the list</p>
+                        <a href="#" class="btn btn-main">Visit Project</a>
+                    </div>
+                </div>
+
+                <div class="tiles tile3">
+                    <figure class="projectimg">
+                        <img src="misc/restaurant-website.png">
+                    </figure>
+                    <div class="project-cap">
+                        <h3>Website Clone</h3>
+                        <p>A clone of a restaurant website template as a way to showcase the formation of the foundation in my approach to stylizing a webpage
+                        </p>
+                        <a href="../Web Dev 1/finallySemantic/assignment/assignment4.html" class="btn btn-main">Visit Project</a>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="row">
+                <h2>Contact</h2>
+            </div>
+            <div class="form-container">
+                <form method="post" action="#" class="contact-form">
+                    <div class="field">
+                        <label for="name">Name</label>
+                        <input type="text" name="name" id="name" placeholder="Enter Your Name" required>
+                    </div>
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input type="Email" name="email" id="email" placeholder="Enter Your Email" required>
+                    </div>
+                    <div class="field">
+                        <label for="message">Message</label>
+                        <textarea name="message" placeholder="Enter Your Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-main">Submit</button>
+                </form>
+            </div>
+        </section>
+
+        <footer class="main-footer">
+            <div class="footer-container">
+
+                <div class="container-top">
+                    <div class="footer-left">
+                        <h4>Marco</h4>
+                        <p>CSET Student studying at Stevens</p>
+                    </div>
+                    <div class="footer-right">
+                        <h4>Socials</h4>
+                        <ul class="social-links">
+                            <li>
+                                <a href='https://github.com/OnionRing24'><ion-icon name="logo-github" class="github"></ion-icon></ion-icon></a>
+                            </li>
+                            <li>
+                                <a href='#'><ion-icon name="logo-linkedin" class="linkedin"></ion-icon></a>
+                            </li>
+                            <li>
+                                <a href='#'><ion-icon name="logo-twitter" class="twitter"></ion-icon></a>
+                            </li>
+                            <li>
+                                <a href='#'><ion-icon name="logo-youtube" class="youtube"></ion-icon></a>
+                            </li>
+                            <li>
+                                <a href='#'><ion-icon name="logo-instagram" class="instagram"></ion-icon></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="container-bottom">
+                    Credit to <a href="https://www.rammaheshwari.com">Ram Maheshwari</a> for the portfolio design
+                </div>
+            </div>
+        </footer>
+
+        <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+        <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    </body>
+</html>
